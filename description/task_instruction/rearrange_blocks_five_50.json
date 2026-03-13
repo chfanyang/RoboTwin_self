@@ -1,0 +1,11 @@
+{
+  "full_description": "Pick up the block and place it into the corresponding color box.",
+  "schema": "",
+  "preference": "num of words should not exceed 50",
+  "seen": [
+    "Pick {A} and place in {F}, then Pick {B} and place in {G}, then Pick {C} and place in {H}, then Pick {D} and place in {I}, and finally Pick {E} and place in {J}."
+  ],
+  "unseen": [
+    "Pick {A} and place in {F}, then Pick {B} and place in {G}, then Pick {C} and place in {H}, then Pick {D} and place in {I}, and finally Pick {E} and place in {J}."
+  ]
+}

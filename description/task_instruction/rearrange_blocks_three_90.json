@@ -1,0 +1,11 @@
+{
+  "full_description": "Pick up the block and place it into the corresponding color box.",
+  "schema": "",
+  "preference": "num of words should not exceed 50",
+  "seen": [
+    "Pick up {A} and place it into {D} , then pick up {B} and place it into {E} , final pick up {C} and place it into {F} ."
+  ],
+  "unseen": [
+    "Pick up {A} and place it into {D} , then pick up {B} and place it into {E} , final pick up {C} and place it into {F} ."
+  ]
+}

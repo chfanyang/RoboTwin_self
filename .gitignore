@@ -1,0 +1,73 @@
+models/
+data/*
+!data/process_stuck.py
+__pycache__/
+**/checkpoints/
+result/
+envs/curobo
+*.zip
+viewer_show.*
+eval_video/
+#task_config/
+**/.DS_Store
+
+# eval result
+eval_result/
+
+# Code Generation
+assets/*
+!assets/_download.py
+!assets/files
+
+policy/weights/*
+
+envs/curobo/*
+
+.vscode
+/config.json
+
+/*.json*
+/*.txt
+
+
+# ========================================
+# 1. 解决你刚才 git add 卡住的“罪魁祸首”
+# ========================================
+policy/pi0/training_data/
+self/
+policy/pi0/uv_old.lock
+policy/ACTFAST/processed_data
+# ========================================
+# 2. 深度学习与强化学习常见日志与权重（防止漏网之鱼）
+# ========================================
+*.log
+logs/
+wandb/
+tensorboard/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# ========================================
+# 3. Python 虚拟环境与编辑器缓存
+# ========================================
+.venv/
+venv/
+env/
+.idea/
+.ipynb_checkpoints/
+
+
+# ========================================
+code_gen
+policy/pi0
+policy/DexVLA
+policy/DP
+policy/DP3
+policy/GO1
+policy/LLaVA-VLA
+policy/openvla-oft
+policy/pi05
+policy/RDT
+policy/TinyVLA
